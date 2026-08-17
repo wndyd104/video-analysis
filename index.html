@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini 영상 분석 AI</title>
+  <script src="./config.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.run/@google/genai"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h2>Gemini 영상 요약기</h2>
+
+    <div class="card">
+      <h3>유튜브 링크 분석</h3>
+      <input type="text" id="youtubeUrl" placeholder="https://www.youtube.com/watch?v=..." />
+      <button id="btnYoutube" type="button">유튜브 분석하기</button>
+    </div>
+
+    <div class="card">
+      <h3>동영상 파일(MP4) 업로드 분석</h3>
+      <input type="file" id="videoFile" accept="video/mp4,video/quicktime" />
+      <button id="btnFile" type="button">파일 분석하기</button>
+    </div>
+
+    <div id="status" class="status"></div>
+    <div class="card result-box">
+      <h3>분석 결과</h3>
+      <div id="result">여기에 요약 결과가 나타납니다.</div>
+    </div>
+  </div>
+
+  <script type="module" src="/script.js"></script>
+</body>
+</html>
